@@ -1,0 +1,23 @@
+.nav
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+ 
+}
+
+.nav2{
+  display: flex;
+  gap: 30px;
+}
+
+.Light{
+  background-color: lightseagreen;
+  color:white;
+}
+
+.Dark{
+  background-color: darkslategray;
+  color: blue;
+}

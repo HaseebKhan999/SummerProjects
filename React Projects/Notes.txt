@@ -1,0 +1,12 @@
+Export- TWO TYPES
+
+i) Named Export
+ii) Default--> A single thing from the complete file. 
+
+
+
+
+
+
+
+VITE----> It is a bundler. It is a folder Creator.   
